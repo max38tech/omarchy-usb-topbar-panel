@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "{{USER_PLUGIN_ID}}",
+  "name": "USB Devices",
+  "version": "1.0.0",
+  "author": "{{USER_NAME}}",
+  "license": "MIT",
+  "description": "Monitor and list connected USB devices with serial COM port details and safe drive ejection",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "USB Devices",
+    "description": "Lists connected USB devices with serial COM ports and safe drive ejection",
+    "category": "System",
+    "aliases": [
+      "usb",
+      "usb-devices",
+      "com-ports"
+    ],
+    "allowMultiple": false
+  }
+}
